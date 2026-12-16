@@ -1,4 +1,3 @@
-// Pulse website interactions — vanilla JavaScript
 (() => {
   const menuButton = document.querySelector(".menu-toggle");
   const nav = document.querySelector(".desktop-nav");
